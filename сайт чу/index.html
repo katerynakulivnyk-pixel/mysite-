@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Автосалон «DriveAuto»</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Автосалон «DriveAuto»</header>
+
+<nav>
+  <button onclick="openModal('about')">Про нас</button>
+  <button onclick="openModal('contact')">Контакти</button>
+  <button onclick="openModal('services')">Послуги</button>
+  <button onclick="openModal('news')">Новини</button>
+  <button onclick="openModal('offers')">Акції</button>
+</nav>
+
+<section class="cars">
+  <div class="car-card">
+    <img src="images/bmw-x5.jpg" alt="BMW X5">
+    <h3>BMW X5</h3>
+    <button onclick="openModal('car1')">Детальніше</button>
+  </div>
+  <div class="car-card">
+    <img src="images/audi-q7.jpg" alt="Audi Q7">
+    <h3>Audi Q7</h3>
+    <button onclick="openModal('car2')">Детальніше</button>
+  </div>
+  <div class="car-card">
+    <img src="images/mercedes-gle.jpg" alt="Mercedes GLE">
+    <h3>Mercedes GLE</h3>
+    <button onclick="openModal('car3')">Детальніше</button>
+  </div>
+  <div class="car-card">
+    <img src="images/tesla-model-x.jpg" alt="Tesla Model X">
+    <h3>Tesla Model X</h3>
+    <button onclick="openModal('car4')">Детальніше</button>
+  </div>
+  <div class="car-card">
+    <img src="images/range-rover.jpg" alt="Range Rover">
+    <h3>Range Rover</h3>
+    <button onclick="openModal('car5')">Детальніше</button>
+  </div>
+  <div class="car-card">
+    <img src="images/mercedes-s-class.jpg" alt="Mercedes S-Class">
+    <h3>Mercedes S-Class</h3>
+    <button onclick="openModal('car6')">Детальніше</button>
+  </div>
+  <div class="car-card">
+    <img src="images/lexus-rx.jpg" alt="Lexus RX">
+    <h3>Lexus RX</h3>
+    <button onclick="openModal('car7')">Детальніше</button>
+  </div>
+  <div class="car-card">
+    <img src="images/audi-a6.jpg" alt="Audi A6">
+    <h3>Audi A6</h3>
+    <button onclick="openModal('car8')">Детальніше</button>
+  </div>
+</section>
+
+<!-- Модальні вікна авто -->
+<div id="car1" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('car1')">&times;</span><h3>BMW X5</h3><p>Рік: 2023<br>Ціна: 65 000 $<br>Повний привід, шкіряний салон, мультимедіа система.</p><img src="images/bmw-x5.jpg"></div></div>
+
+<div id="car2" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('car2')">&times;</span><h3>Audi Q7</h3><p>Рік: 2022<br>Ціна: 60 000 $<br>Великий салон, комфортний для сімейних поїздок.</p><img src="images/audi-q7.jpg"></div></div>
+
+<div id="car3" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('car3')">&times;</span><h3>Mercedes GLE</h3><p>Рік: 2023<br>Ціна: 70 000 $<br>Преміальний комфорт та сучасний дизайн.</p><img src="images/mercedes-gle.jpg"></div></div>
+
+<div id="car4" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('car4')">&times;</span><h3>Tesla Model X</h3><p>Рік: 2023<br>Ціна: 80 000 $<br>Електромобіль з автопілотом, швидка зарядка.</p><img src="images/tesla-model-x.jpg"></div></div>
+
+<div id="car5" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('car5')">&times;</span><h3>Range Rover</h3><p>Рік: 2022<br>Ціна: 75 000 $<br>Розкішний інтер’єр, повний привід.</p><img src="images/range-rover.jpg"></div></div>
+
+<div id="car6" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('car6')">&times;</span><h3>Mercedes S-Class</h3><p>Рік: 2023<br>Ціна: 90 000 $<br>Розкішний салон та топові технології.</p><img src="images/mercedes-s-class.jpg"></div></div>
+
+<div id="car7" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('car7')">&times;</span><h3>Lexus RX</h3><p>Рік: 2023<br>Ціна: 70 000 $<br>Комфортний та стильний SUV для сімейних поїздок.</p><img src="images/lexus-rx.jpg"></div></div>
+
+<div id="car8" class="modal"><div class="modal-content"><span class="close" onclick="closeModal('car8')">&times;</span><h3>Audi A6</h3><p>Рік: 2022<br>Ціна: 55 000 $<br>Комфортний бізнес-седан з топовими технологіями.</p><img src="images/audi-a6.jpg"></div></div>
+
+<script>
+function openModal(id){ document.getElementById(id).style.display="block"; }
+function closeModal(id){ document.getElementById(id).style.display="none"; }
+window.onclick=function(e){ if(e.target.classList.contains('modal')){ e.target.style.display="none"; } }
+</script>
+
+<footer>© 2026 Автосалон «DriveAuto». Всі права захищені.</footer>
+
+</body>
+</html>
